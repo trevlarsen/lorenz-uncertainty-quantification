@@ -43,6 +43,6 @@ poster.pdf                   # My prepared research poster
 
 ## Academic context and reference
 
-This is my BYU CS 580 (Theory of Predictive Modeling) Final Poster Project.
+This is my BYU CS 580 (Theory of Predictive Modeling) Final Poster Project. The completed poster can be viewed [here](poster.pdf).
 
 Lorenz, E. N. (1963). *Deterministic Nonperiodic Flow*. **Journal of the Atmospheric Sciences, 20**, 130–141.
