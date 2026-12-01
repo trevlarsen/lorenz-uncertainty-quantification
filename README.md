@@ -25,9 +25,9 @@ A chaotic system can have precisely estimated parameters and still be difficult 
 1. Clone or download this repository and open a terminal in its root directory
 2. Create and activate a virtual environment (I recommend uv)
 3. Install the dependencies and the Jupyter extension in VS Code
-4. Run the notebook cells in `full_walkthrough.ipynb` from top to bottom.
+4. Run the notebook cells in [`full_walkthrough.ipynb`](full_walkthrough.ipynb) from top to bottom.
 
-The experiments use fixed NumPy random seeds, so the same data and posterior-sampling procedure can be reproduced. Figures are embedded in the notebook by default. Additional, the notebook saves poster quality figures into `figures/`. These lines can be commented out if desired.
+The experiments use fixed NumPy random seeds, so the same data and posterior-sampling procedure can be reproduced. Figures are embedded in the notebook by default. Additional, the notebook saves poster quality figures into [`figures/`](figures/). These lines can be commented out if desired.
 
 ## Repository contents
 
@@ -39,10 +39,10 @@ figures/                     # Saved poster quality PNGs
 poster.pdf                   # My prepared research poster
 ```
 
-`full_walkthrough.ipynb` deliberately leaves experiment settings, high level code interaction, and straightforward figure construction visible as a walkthrough. `utils.py` contains the reusable numerical methods and shared styling/figure helpers.
+[`full_walkthrough.ipynb`](full_walkthrough.ipynb) deliberately leaves experiment settings, high level code interaction, and straightforward figure construction visible as a walkthrough. [`utils.py`](utils.py) contains the reusable numerical methods and shared styling/figure helpers.
 
 ## Academic context and reference
 
-This is my CS 580 (Theory of Predictive Modeling) Final Poster Project.
+This is my BYU CS 580 (Theory of Predictive Modeling) Final Poster Project.
 
 Lorenz, E. N. (1963). *Deterministic Nonperiodic Flow*. **Journal of the Atmospheric Sciences, 20**, 130–141.
